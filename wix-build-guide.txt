@@ -1,0 +1,11 @@
+WIX RECREATION GUIDE
+
+Create a Wix site and choose a clean portfolio/business template. Recreate these sections in order:
+1. Hero: Josh Evans; Website Designer | Virtual Assistant | Digital Marketing Specialist; headline “Helping your business show up, stand out and grow online.”
+2. About: short introduction and Starrlex Agency affiliation.
+3. Services: Website Design, Virtual Assistance, Digital Marketing.
+4. Selected Work: use verified projects or clearly labelled concept work only.
+5. Process: Understand, Plan, Deliver.
+6. Contact: joshwebauditor@gmail.com and WhatsApp +2349161966685.
+
+Use a warm off-white background, deep navy text, muted gold accents, Manrope-style headings and DM Sans-style body text. Keep Starrlex as a small affiliation, not the main brand.
