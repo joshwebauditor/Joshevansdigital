@@ -26,3 +26,8 @@ joshwebauditor@gmail.com
 WhatsApp: https://wa.me/2349161966685
 
 Starrlex Agency is shown as a small professional affiliation.
+
+
+PORTRAIT UPDATE:
+The hero initials graphic has been replaced with assets/josh-evans-portrait.webp.
+Upload the updated index.html, styles.css, and the assets folder to the repository root.
